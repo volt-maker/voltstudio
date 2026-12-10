@@ -1,0 +1,22 @@
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: *
+Allow: /
+Disallow: /assets/w2/
+Disallow: /assets/w2m/
+Disallow: /signature/
+
+User-agent: Googlebot-Image
+Disallow: /assets/
+Allow: /assets/og.png
+Allow: /assets/og-en.png
+
+Sitemap: https://voltstudio.fr/sitemap.xml
