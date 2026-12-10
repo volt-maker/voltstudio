@@ -1,0 +1,27 @@
+$TTL 3600
+@	IN SOA dns100.ovh.net. tech.ovh.net. (2094975248 86400 3600 3600000 60)
+        IN NS     dns100.ovh.net.
+        IN NS     ns100.ovh.net.
+        IN MX     1 aspmx.l.google.com.
+        IN MX     5 alt1.aspmx.l.google.com.
+        IN MX     5 alt2.aspmx.l.google.com.
+        IN MX     10 alt3.aspmx.l.google.com.
+        IN MX     10 alt4.aspmx.l.google.com.
+        IN A     5.135.23.164
+        IN TXT     "google-site-verification=GLdcYNCmAN4gozM0mz7mrEcDA1PtCfIfAtrbM-voqX8"
+        IN TXT     "google-site-verification=BW9WTyc9_0boxZ9BW3HCtXKva7QJfjnUbz6Q3-UEgwk"
+        IN TXT     "v=spf1 include:_spf.google.com include:mx.ovh.com ~all"
+_acme-challenge.t        IN CNAME     t.voltstudio.fr.19be80ff1430d7aa.dcv.cloudflare.com.
+_cf-custom-hostname.t        IN TXT     "526634a4-9b27-4f72-ae57-c81c17d78451"
+_dmarc        IN TXT     "v=DMARC1; p=none; rua=mailto:dmarc@voltstudio.fr"
+accounts        IN CNAME     accounts.clerk.services.
+clerk        IN CNAME     frontend-api.clerk.services.
+clk._domainkey        IN CNAME     dkim1.uhle5fz68zxx.clerk.services.
+clk2._domainkey        IN CNAME     dkim2.uhle5fz68zxx.clerk.services.
+clkmail        IN CNAME     mail.uhle5fz68zxx.clerk.services.
+google._domainkey        IN TXT     ( "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlRNEsn7qVgbABG0P72V1htv3Q0G4gc+SUusEVLLVGAmuOpSNkJ+JP8B7Eh3K2HD2aPQc6n0qSAvuAzv8rOHcxFJfba+ofmh46i/zn6wZlkgjngfNvwdNCA38zsKR20jENe6PXKtcBeBZUDibzHpgA/QyHxwNlp52b9UkjpNovz65sfhHFbo8fIeLawX7i0m5q" "6X9vdHl6vPtp+Y5J9+8o2deajimBwMGrp7TAtgbl8/7gcWNkUaiWliiBPU1F30yHoW1rqy9eYUR+kdBNmJ4uIYikDhlCHIblevfc6HeCJdq5qEj+u/oRKDSf5sgjRVzV/3W8BIFClVE1n/H0vI9OwIDAQAB" )
+resend._domainkey        IN TXT     "p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDaOLUddErf2JqZBQdIFPiBlDw4mSMPVN3PMALu/E1ZoIaGEQBiZeoS8fXQGYb6xpzu/5OxPfSNQh8NXOiaaf4nxzqIPxaCdYq8hjUbfVdtbb6u/eiIfRy7SI4zSH44ofMQ0UsHfdQr66H4gzWS8Ko6J/zePqXMt4xjTXqkzyPlNQIDAQAB"
+send        IN MX     10 feedback-smtp.eu-west-1.amazonses.com.
+send        IN TXT     "v=spf1 include:amazonses.com ~all"
+t        IN CNAME     ct-proxy.lagrowthmachine.com.
+www        IN A     5.135.23.164
